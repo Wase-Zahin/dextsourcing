@@ -3,7 +3,7 @@ export const SITE = {
     email: "info@dextsourcingbd.com",
     phone: "+880 1355 330355",
     address: "House# 340. Road# 15, Block# K, Banasree, Dhaka 1219",
-    mapQuery: "Dhaka, Bangladesh",
+    mapQuery: "Dext Sourcing",
 };
 
 export type ListBlock = { title: string; ordered?: boolean; items: string[] };

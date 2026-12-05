@@ -128,13 +128,13 @@ export default function Footer() {
                         </ul>
 
                         <div className="mt-7 flex gap-5">
-                            <a href="#" className={link}>
+                            <a href="https://www.linkedin.com/company/dextsourcing/" className={link}>
                                 LinkedIn
                             </a>
-                            <a href="#" className={link}>
+                            <a href="https://www.facebook.com/share/Dextsourcing" className={link}>
                                 Facebook
                             </a>
-                            <a href="#" className={link}>
+                            <a href="https://www.instagram.com/dextsourcing" className={link}>
                                 Instagram
                             </a>
                         </div>

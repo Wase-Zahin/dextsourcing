@@ -6,6 +6,6 @@ const files = import.meta.glob<string>("./*.{jpg,jpeg,png,webp,avif}", {
 });
 
 // no groups yet: natural filename order (2.jpg before 10.jpg)
-export const denim_others: string[] = sortImages(files, {}, "denim-others");
+export const towel_hammam_turkish: string[] = sortImages(files, {}, "towel-others");
 
-export default denim_others;
+export default towel_hammam_turkish;

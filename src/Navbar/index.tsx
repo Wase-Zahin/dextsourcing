@@ -72,9 +72,9 @@ export default function Navbar() {
                             <Phone size={14} aria-hidden/> {PHONE}
                         </a>
                         <div className="hidden items-center gap-4 lg:flex">
-                            <a href="#" className={topLink}>LinkedIn</a>
-                            <a href="#" className={topLink}>Facebook</a>
-                            <a href="#" className={topLink}>Instagram</a>
+                            <a href="https://www.linkedin.com/company/dextsourcing/" className={topLink}>LinkedIn</a>
+                            <a href="https://www.facebook.com/share/Dextsourcing" className={topLink}>Facebook</a>
+                            <a href="https://www.instagram.com/dextsourcing" className={topLink}>Instagram</a>
                         </div>
                     </div>
                 </div>

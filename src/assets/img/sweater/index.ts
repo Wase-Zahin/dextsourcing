@@ -1,4 +1,4 @@
-import {sortImages, type ImageGroups} from "../sortImages";
+import {type ImageGroups, sortImages} from "../sortImages";
 
 const files = import.meta.glob<string>("./*.{jpg,jpeg,png,webp,avif}", {
     eager: true,
@@ -21,6 +21,6 @@ const groups: ImageGroups = {
     ],
 };
 
-export const sweater_baby: string[] = sortImages(files, groups, "sweater-baby");
+export const sweater: string[] = sortImages(files, groups, "sweater");
 
-export default sweater_baby;
+export default sweater;

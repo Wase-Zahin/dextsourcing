@@ -5,8 +5,8 @@ import Stats from "../Stats";
 import CertMarquee from "../components/certmarquee.tsx";
 import {Reveal} from "../components/reveal.tsx";
 import Img1 from "../assets/img/Towels.jpg.jpeg";
-import Img2 from "../assets/img/happy-sewing.avif";
-import Img3 from "../assets/img/Towels_at_Sewing_floor.jpg.jpeg";
+import Img2 from "../assets/img/Towels_at_Sewing_floor.jpg.jpeg";
+import Img3 from "../assets/img/pexels-photo-31030995.avif";
 
 const pillars = [
     {
@@ -41,7 +41,7 @@ const steps = [
     },
     {
         title: "Production",
-        text: "Your merchandiser follows the order daily, from fabric to sewing to finishing.",
+        text: "Our merchandiser follows the order daily, from fabric to sewing to finishing.",
     },
     {
         title: "Quality control",
@@ -103,7 +103,7 @@ export default function AboutPage() {
 
                             <p>
                                 We specialize in five core garment categories (woven, denim, knit, sweater, and
-                                homewear) operating through 14+ compliance-certified partner factories with a
+                                home-textile) operating through 14+ compliance-certified partner factories with a
                                 combined production capacity exceeding 1 million pieces per month.
                             </p>
                         </div>

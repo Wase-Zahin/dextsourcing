@@ -6,7 +6,6 @@ import {Reveal} from "../components/reveal.tsx";
 import {getProduct} from "../components/site.ts";
 
 import {knit_tshirt} from "../assets/img/knit-tshirt";
-import {knit_fleece} from "../assets/img/knit-fleece";
 import {knit_polo} from "../assets/img/knit-polo";
 import {knit_others} from "../assets/img/knit-others";
 import {knit_hoodie} from "../assets/img/knit-hoodie";
@@ -14,26 +13,27 @@ import {knit_trouser} from "../assets/img/knit-trouser";
 import {knit_sweatshirt} from "../assets/img/knit-sweatshirt";
 import {knit_shorts} from "../assets/img/knit-shorts";
 
-import {woven_others} from "../assets/img/woven-others";
 import {woven_shirt} from "../assets/img/woven-shirt";
 import {woven_jacket} from "../assets/img/woven-jacket";
 import {woven_long_pant} from "../assets/img/woven-long_pant";
 import {woven_shorts} from "../assets/img/woven-shorts";
 
-import {sweater_baby} from "../assets/img/sweater-baby";
-import {sweater_long} from "../assets/img/sweater-long";
-import {sweater_others} from "../assets/img/sweater-others";
+import {sweater} from "../assets/img/sweater";
+import {sweater_polo} from "../assets/img/sweater-polo";
 
 import {denim_jacket} from "../assets/img/denim-jacket";
-import {denim_ladies} from "../assets/img/denim-ladies";
 import {denim_long_pant} from "../assets/img/denim-long_pant";
 import {denim_shorts} from "../assets/img/denim-shorts";
 import {denim_shirt} from "../assets/img/denim-shirt";
-import {denim_others} from "../assets/img/denim-others";
 
 import {towel_terry_kitchen} from "../assets/img/towel-terry_kitchen";
-import {towel_others} from "../assets/img/towel-others";
 import {towel_bed_spread} from "../assets/img/towel-bed_spread";
+import {towel_terry} from "../assets/img/towel-terry";
+import {towel_hammam_turkish} from "../assets/img/towel-hammam-turkish";
+import {towel_special_finished} from "../assets/img/towel-special-finished";
+import {towel_terry_bathrobe_wrapper} from "../assets/img/towel-terry-bathrobe-wrapper";
+import {towel_terry_beach} from "../assets/img/towel-terry-beach";
+import {towel_terry_nursery_kids} from "../assets/img/towel-terry-nursery-kids";
 
 import {comboSets} from "../assets/img/sets";
 
@@ -60,34 +60,34 @@ const galleries: Record<string, { label: string; images: string[] }[]> = {
         {label: "Hoodie", images: knit_hoodie},
         {label: "Sweatshirt", images: knit_sweatshirt},
         {label: "Trouser", images: knit_trouser},
-        {label: "Fleece", images: knit_fleece},
         {label: "Shorts", images: knit_shorts},
-        {label: "Others", images: knit_others},
+        {label: "Tops", images: knit_others},
     ],
     woven: [
+        {label: "Long Pant", images: woven_long_pant},
+        {label: "Shorts", images: woven_shorts},
         {label: "Jacket", images: woven_jacket},
         {label: "Shirt", images: woven_shirt},
-        {label: "Shorts", images: woven_shorts},
-        {label: "Long Pant", images: woven_long_pant},
-        {label: "Others", images: woven_others},
     ],
     sweater: [
-        {label: "Baby", images: sweater_baby},
-        {label: "Long", images: sweater_long},
-        {label: "Others", images: sweater_others},
+        {label: "Sweater", images: sweater},
+        {label: "Sweater Polo", images: sweater_polo},
     ],
     denim: [
-        {label: "Jacket", images: denim_jacket},
-        {label: "Ladies", images: denim_ladies},
-        {label: "Shorts", images: denim_shorts},
         {label: "Long Pant", images: denim_long_pant},
+        {label: "Shorts", images: denim_shorts},
+        {label: "Jacket", images: denim_jacket},
         {label: "Shirt", images: denim_shirt},
-        {label: "Others", images: denim_others},
     ],
     "hometextile-other": [
+        {label: "Terry Towel", images: towel_terry},
+        {label: "Hammam Turkish", images: towel_hammam_turkish},
+        {label: "Terry Bathrobe Wrapper", images: towel_terry_bathrobe_wrapper},
+        {label: "Terry Beach", images: towel_terry_beach},
         {label: "Terry Kitchen", images: towel_terry_kitchen},
+        {label: "Terry Nursery Kids", images: towel_terry_nursery_kids},
+        {label: "Special Finished Towel", images: towel_special_finished},
         {label: "Bed Spread", images: towel_bed_spread},
-        {label: "Others", images: towel_others},
     ],
 };
 
