@@ -4,7 +4,11 @@ import {ChevronLeft, ChevronRight} from "lucide-react";
 
 import Img1 from "../assets/img/Towels_at_Sewing_floor.jpg.jpeg";
 import Img2 from "../assets/img/Towels_Finishing_floor.jpg.jpeg";
-import Img3 from "../assets/img/Sewing.avif";
+import Img3 from "../assets/img/Sewing_Factory.jpeg";
+import Img4 from "../assets/img/Sewing.avif";
+import Img5 from "../assets/img/Washing_Factory.jpeg";
+import Img6 from "../assets/img/Dying_Project.jpeg";
+import Img7 from "../assets/img/pexels-photo-31030995.avif";
 
 const slides = [
     {
@@ -20,7 +24,27 @@ const slides = [
     {
         kicker: "Dext Sourcing",
         title: "Woven, Denim, Knit & Sweater Manufacturer",
+        photo: Img4,
+    },
+    {
+        kicker: "Dext Sourcing",
+        title: "One-Stop Solution for All Apparel Product Categories",
         photo: Img3,
+    },
+    {
+        kicker: "Dext Sourcing",
+        title: "Washing Project",
+        photo: Img5,
+    },
+    {
+        kicker: "Dext Sourcing",
+        title: "Dyeing Project",
+        photo: Img6,
+    },
+    {
+        kicker: "Dext Sourcing",
+        title: "One-Stop Solution for All Home-Textile Product Categories",
+        photo: Img7,
     },
 ];
 

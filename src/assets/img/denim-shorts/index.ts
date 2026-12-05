@@ -1,11 +1,36 @@
+import {sortImages, type ImageGroups} from "../sortImages";
+
 const files = import.meta.glob<string>("./*.{jpg,jpeg,png,webp,avif}", {
     eager: true,
     import: "default",
 });
 
-// natural sort so 2.jpg comes before 10.jpg
-export const denim_shorts: string[] = Object.entries(files)
-    .sort(([a], [b]) => a.localeCompare(b, undefined, {numeric: true}))
-    .map(([, src]) => src);
+// Same kind of product stays together: groups show in this order,
+// photos not listed here are shown at the end.
+const groups: ImageGroups = {
+    "Men's - rolled hem": [
+        "1.jpeg",
+        "2.jpeg",
+        "3.jpeg",
+        "4.jpeg",
+        "5.jpeg",
+        "6.jpeg",
+        "Denim - Shorts.png",
+    ],
+    "Men's - relaxed / cargo": [
+        "Denim Shorts.png",
+        "Denim-Shorts.png",
+    ],
+    "Ladies": [
+        "Denim (1).png",
+        "Denim (7).png",
+        "Denim (10).png",
+        "Denim (20).png",
+        "Denim (21).png",
+        "Denim (22).png",
+    ],
+};
+
+export const denim_shorts: string[] = sortImages(files, groups, "denim-shorts");
 
 export default denim_shorts;

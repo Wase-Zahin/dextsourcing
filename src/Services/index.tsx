@@ -62,10 +62,16 @@ const services = [
         text: "Logos and artwork stitched with consistent quality across every piece.",
     },
     {
-        slug: "dying-washing",
-        title: "Garment Dyeing & Wash",
+        slug: "dying",
+        title: "Garment Dyeing",
         photo: 37270879,
-        text: "Dyeing and wash finishes tested for color fastness and feel.",
+        text: "Dyeing finishes tested for color fastness and feel.",
+    },
+    {
+        slug: "washing",
+        title: "Garment Washing",
+        photo: 37270879,
+        text: "Washing finishes tested for color fastness and feel.",
     },
     {
         slug: "printing",

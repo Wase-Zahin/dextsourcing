@@ -66,7 +66,7 @@ export default function AboutPage() {
             <PageHeader
                 title="About Dext Sourcing"
                 photo={Img1}
-                subtitle="A multinational buying hub, manufacturer and exporter of woven, denim, knit and sweater garments."
+                subtitle="A multinational buying hub, manufacturer and exporter of woven, denim, knit, sweater garments and home-textile products."
                 crumbs={[{label: "About"}]}
             />
 

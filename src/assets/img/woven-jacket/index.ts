@@ -1,11 +1,40 @@
+import {sortImages, type ImageGroups} from "../sortImages";
+
 const files = import.meta.glob<string>("./*.{jpg,jpeg,png,webp,avif}", {
     eager: true,
     import: "default",
 });
 
-// natural sort so 2.jpg comes before 10.jpg
-export const woven_jacket: string[] = Object.entries(files)
-    .sort(([a], [b]) => a.localeCompare(b, undefined, {numeric: true}))
-    .map(([, src]) => src);
+// Same kind of product stays together: groups show in this order,
+// photos not listed here are shown at the end.
+const groups: ImageGroups = {
+    "Harrington / zip-front": [
+        "1.png",
+        "Woven-Jacket-1.png",
+        "Woven-Jacket-2.png",
+        "Woven-Jacket-01.png",
+        "Woven-Jacket-4.png",
+    ],
+    "Bomber": [
+        "Woven-Jacket-5.png",
+        "Woven-Jacket-3.png",
+    ],
+    "Padded / quilted": [
+        "Woven-Jacket-6.png",
+        "Woven-Jacket1.png",
+    ],
+    "Hooded parka": [
+        "Woven-Jacket Long.png",
+    ],
+    "Shirt jacket": [
+        "Woven-Jacket shirt.png",
+    ],
+    "Hi-vis workwear": [
+        "Woven- Workwear Jacket.png",
+        "Woven-Workwear LongSleeve Jacket.png",
+    ],
+};
+
+export const woven_jacket: string[] = sortImages(files, groups, "woven-jacket");
 
 export default woven_jacket;

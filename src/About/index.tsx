@@ -1,5 +1,5 @@
 import {Link} from "react-router-dom";
-import Img from "../assets/img/Untitled.jpg.jpeg";
+import Img from "../assets/img/Sewing_Factory.jpeg";
 
 export default function About() {
     return (

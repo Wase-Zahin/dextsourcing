@@ -1,11 +1,11 @@
+import {sortImages} from "../sortImages";
+
 const files = import.meta.glob<string>("./*.{jpg,jpeg,png,webp,avif}", {
     eager: true,
     import: "default",
 });
 
-// natural sort so 2.jpg comes before 10.jpg
-export const knit_shorts: string[] = Object.entries(files)
-    .sort(([a], [b]) => a.localeCompare(b, undefined, {numeric: true}))
-    .map(([, src]) => src);
+// no groups yet: natural filename order (2.jpg before 10.jpg)
+export const knit_shorts: string[] = sortImages(files, {}, "knit-shorts");
 
 export default knit_shorts;
