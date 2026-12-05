@@ -36,12 +36,10 @@ const groups: ImageGroups = {
     ],
     "Long sleeve - flannel / check": [
         "Woven-Shirt.png",
-        "Woven-Shirt-3.png",
         "Woven-SHirt-Baby.png",
     ],
     "Long sleeve - overshirt": [
         "1.png",
-        "Woven-Shirt.6.png",
         "Woven-Shir.png",
         "Woven-Shirt1.png",
     ],

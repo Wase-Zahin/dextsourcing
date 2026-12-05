@@ -4,6 +4,7 @@ import PageHeader from "../components/pageheader.tsx";
 import CertMarquee from "../components/certmarquee.tsx";
 import {Reveal} from "../components/reveal.tsx";
 import {bg} from "../Img/images.tsx";
+import compliancePhoto from "../assets/img/pexels-photo-32399705.avif";
 
 const major = [
     "Sufficient provision of pure drinking water for the workers as certification of BUET.",
@@ -136,7 +137,7 @@ export default function ComplianceEthicsPage() {
         <>
             <PageHeader
                 title="Compliance & Ethics"
-                photo={32399705}
+                photo={compliancePhoto}
                 subtitle="We obey all legal and social compliances guided by laws and regulatory bodies as per local government order and global requirements."
                 crumbs={[{label: "Compliance & Ethics"}]}
             />

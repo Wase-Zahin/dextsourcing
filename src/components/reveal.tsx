@@ -1,7 +1,7 @@
 import {type CSSProperties, type ElementType, type ReactNode, useEffect, useRef, useState} from "react";
 
 /** True once the element has scrolled into view (fires once). */
-export function useInView<T extends Element>(threshold = 0.15) {
+function useInView<T extends Element>(threshold = 0.15) {
     const ref = useRef<T>(null);
     const [inView, setInView] = useState(false);
 

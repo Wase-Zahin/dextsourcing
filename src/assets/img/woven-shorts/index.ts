@@ -22,7 +22,6 @@ const groups: ImageGroups = {
         "Woven-Shorts..png",
         "Woven-Shorts.png",
         "Woven-Shorts12.png",
-        "Woven-Shorts3.png",
         "Woven-Shorts5.png",
         "Woven-Shorts6.png",
     ],
@@ -66,8 +65,6 @@ const groups: ImageGroups = {
     "Swim / board shorts": [
         "Woven-SHort-10.png",
         "Woven-Shorts,..png",
-        "Woven-Sweem Short.png",
-        "Woven-Sweem Shorts.png",
     ],
     "Kids": [
         "Woven-Shorts-10.png",

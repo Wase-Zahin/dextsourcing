@@ -29,9 +29,18 @@ const groups: ImageGroups = {
     "Shirt jacket": [
         "Woven-Jacket shirt.png",
     ],
+    "Kids jackets": [
+        "Woven-Hoodie-Baby.png",
+        "Woven-Hoodie.png",
+        "Woven-Sewatshirt-Baby.png",
+    ],
+    "Vests": [
+        "Woven-Vest-Baby.png",
+        "Woven-Vest..png",
+        "Woven-Vest.png",
+    ],
     "Hi-vis workwear": [
         "Woven- Workwear Jacket.png",
-        "Woven-Workwear LongSleeve Jacket.png",
     ],
 };
 

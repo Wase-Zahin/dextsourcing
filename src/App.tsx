@@ -1,6 +1,7 @@
 import {useEffect} from "react";
 import {Navigate, Route, Routes, useLocation} from "react-router-dom";
 import "./components/animations.css";
+import {usePageMeta} from "./seo/usePageMeta.ts";
 
 import Navbar from "./Navbar";
 import Footer from "./Footer";
@@ -50,6 +51,7 @@ function ScrollManager() {
 
 export default function App() {
     const {pathname} = useLocation();
+    usePageMeta(pathname);
 
     return (
         <div id="top"

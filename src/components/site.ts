@@ -1,3 +1,5 @@
+import {servicePhotos} from "../assets/img/services";
+
 export const SITE = {
     name: "Dext Sourcing",
     email: "info@dextsourcingbd.com",
@@ -11,7 +13,7 @@ export type Service = {
     slug: string;
     title: string;
     subtitle: string;
-    photo: number;
+    photo: string;
     short: string;
     paragraphs: string[];
     lists: ListBlock[];
@@ -22,7 +24,7 @@ export const services: Service[] = [
         slug: "r-d",
         title: "Research & Development",
         subtitle: "Ideas that become products",
-        photo: 17710255,
+        photo: servicePhotos["r-d"],
         short: "We study trends and fabrics so your product is ready before the season starts.",
         paragraphs: [
             "Our R&D team studies market trends, fabrics, trims and construction methods so we can suggest better, more cost-effective and more durable ways to make your styles.",
@@ -45,7 +47,7 @@ export const services: Service[] = [
         slug: "sample-development",
         title: "Sample Development",
         subtitle: "Right the first time",
-        photo: 4622203,
+        photo: servicePhotos["sample-development"],
         short: "We always give extra priority to samples that match your tech pack the first time.",
         paragraphs: [
             "We always give extra priority to sample development, because a good sample is the quickest way to build trust and avoid mistakes in bulk production.",
@@ -68,7 +70,7 @@ export const services: Service[] = [
         slug: "merchandising",
         title: "Merchandising",
         subtitle: "One contact from costing to shipment",
-        photo: 27893058,
+        photo: servicePhotos["merchandising"],
         short: "Our main concern is your order, followed from costing to shipment by one merchandiser.",
         paragraphs: [
             "In Dext Sourcing, our main concern is keeping every order on track. Your dedicated merchandiser is your single point of contact from the first quotation to the last shipment.",
@@ -91,7 +93,7 @@ export const services: Service[] = [
         slug: "fabric-sourcing",
         title: "Fabric Sourcing",
         subtitle: "The right fabric at the right price",
-        photo: 36296433,
+        photo: servicePhotos["fabric-sourcing"],
         short: "Tested fabrics from trusted mills, matched to your quality and price targets.",
         paragraphs: [
             "To ensure the best quality fabrics, we source from trusted mills and from our own knitting and weaving partners, and we test every fabric before it reaches the cutting table.",
@@ -114,7 +116,7 @@ export const services: Service[] = [
         slug: "production",
         title: "Production",
         subtitle: "Experienced & Dedicated Production Team",
-        photo: 31031120,
+        photo: servicePhotos["production"],
         short: "Orders placed with compliant factories and tracked closely every day.",
         paragraphs: [
             "Dext Sourcing has more than 14 factories under its belt for productions of various RMG products; which are all compliance factories. We comprise of multiple and separate factories for our knit, woven, denim & sweater productions, so there is close to no chance of orders overlapping.",
@@ -161,7 +163,7 @@ export const services: Service[] = [
         slug: "qa-and-qc",
         title: "QA and QC",
         subtitle: "Quality checked at every stage",
-        photo: 31251573,
+        photo: servicePhotos["qa-and-qc"],
         short: "A team of experienced inspectors checks inline and final quality to your AQL.",
         paragraphs: [
             "Dext Sourcing has a team of experienced quality professionals who inspect your order at every stage, from yarn to finished product.",
@@ -184,7 +186,7 @@ export const services: Service[] = [
         slug: "delivery-and-shipment",
         title: "Delivery and Shipment",
         subtitle: "Packed properly. Delivered on time.",
-        photo: 3057960,
+        photo: servicePhotos["delivery-and-shipment"],
         short: "Proper packing and on-time goods delivery to your forwarder or port.",
         paragraphs: [
             "Proper packing and on-time goods delivery are part of our promise. We are flexible to custom pack to any extent; we only need your specifications.",
@@ -206,7 +208,7 @@ export const services: Service[] = [
         slug: "knitting",
         title: "Knitting",
         subtitle: "Fabric and panels, made in-house",
-        photo: 31251581,
+        photo: servicePhotos["knitting"],
         short: "Knitting factories equipped for jersey, rib, fleece and sweater panels.",
         paragraphs: [
             "Our knitting factories are equipped with modern machines for jersey, rib, interlock, fleece and sweater panels, so we control fabric quality from the very first step.",
@@ -229,7 +231,7 @@ export const services: Service[] = [
         slug: "embroidery",
         title: "Embroidery",
         subtitle: "Detail that holds up in the wash",
-        photo: 29107942,
+        photo: servicePhotos["embroidery"],
         short: "Logos and artwork stitched with consistent quality across every piece.",
         paragraphs: [
             "We provide our clients with all kinds of embroidery, from small chest logos to all-over designs, stitched with consistent quality across every piece in the order.",
@@ -246,7 +248,7 @@ export const services: Service[] = [
         slug: "dying-washing",
         title: "Garment Dyeing & Wash",
         subtitle: "Exact shades and the right hand-feel",
-        photo: 37270879,
+        photo: servicePhotos["dying-washing"],
         short: "Dyeing and wash finishes tested for color fastness and feel.",
         paragraphs: [
             "To ensure the best quality and exact shades, we run dyeing and wash trials against your swatch or Pantone number before bulk production starts.",
@@ -263,7 +265,7 @@ export const services: Service[] = [
         slug: "printing",
         title: "Printing",
         subtitle: "Artwork reproduced faithfully",
-        photo: 17609847,
+        photo: servicePhotos["printing"],
         short: "Screen, digital and pigment printing matched to your approved artwork.",
         paragraphs: [
             "Our printing facilities are capable of handling a wide range of techniques and placements, from simple one-color prints to detailed all-over artwork.",
@@ -280,7 +282,7 @@ export const services: Service[] = [
         slug: "trimming-accessories",
         title: "Trimming & Accessories",
         subtitle: "Every small part, sourced with the garment",
-        photo: 35285958,
+        photo: servicePhotos["trimming-accessories"],
         short: "Labels, buttons, zippers and packaging sourced together with the garment.",
         paragraphs: [
             "All our accessories and trims are sourced or made to your specification, tested, and approved before they reach the sewing line.",

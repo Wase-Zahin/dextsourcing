@@ -23,6 +23,12 @@ const groups: ImageGroups = {
         "KNit-Sweatshirt1.png",
         "Knit-Sweateshirt-Baby.png",
     ],
+    "Kids fleece jackets": [
+        "10.jpeg",
+        "11.jpeg",
+        "9.jpeg",
+        "15.jpeg",
+    ],
     "Kids shirt jacket": [
         "Knit-Sweatshirt-Baby2.png",
     ],

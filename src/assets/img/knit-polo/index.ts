@@ -10,11 +10,9 @@ const files = import.meta.glob<string>("./*.{jpg,jpeg,png,webp,avif}", {
 const groups: ImageGroups = {
     "Green": [
         "Knit-Polo Shirt,.png",
-        "Knit-Polo..png",
     ],
     "Magenta": [
         "Knit-Polo Shortsleeve.png",
-        "Knit-Polo.png",
     ],
     "Tipped collar": [
         "Knit-Polo Shirt.png",

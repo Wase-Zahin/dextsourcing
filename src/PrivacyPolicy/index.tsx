@@ -2,6 +2,7 @@ import {Link} from "react-router-dom";
 import PageHeader from "../components/pageheader.tsx";
 import {Reveal} from "../components/reveal.tsx";
 import {SITE} from "../components/site.ts";
+import {px} from "../Img/images.tsx";
 
 // NOTE: this is a general template. Have it reviewed against the laws that apply to your business.
 const sections = [
@@ -68,7 +69,7 @@ export default function PrivacyPolicy() {
         <>
             <PageHeader
                 title="Privacy Policy"
-                photo={31251573}
+                photo={px(31251573)}
                 subtitle="How Dext Sourcing collects, uses and protects your information."
                 crumbs={[{label: "Privacy Policy"}]}
             />

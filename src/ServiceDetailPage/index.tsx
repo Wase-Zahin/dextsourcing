@@ -3,8 +3,8 @@ import {ArrowLeft, ArrowRight, Check} from "lucide-react";
 import PageHeader from "../components/pageheader.tsx";
 import CertMarquee from "../components/certmarquee.tsx";
 import {Reveal} from "../components/reveal.tsx";
-import {bg} from "../Img/images.tsx";
 import {getService, services} from "../components/site";
+import {photoBg} from "../assets/img/services";
 import NotFoundPage from "../NotFoundPage";
 
 export default function ServiceDetailPage() {
@@ -78,7 +78,7 @@ export default function ServiceDetailPage() {
                                 role="img"
                                 aria-label={service.title}
                                 className="aspect-[16/9] w-full bg-cover bg-center shadow-xl"
-                                style={{backgroundImage: bg(service.photo, 1400)}}
+                                style={{backgroundImage: photoBg(service.photo)}}
                             />
                             <h2 className="mt-10 font-['Playfair_Display',serif] text-3xl font-bold text-[#1B4A72] sm:text-4xl">{service.title}</h2>
                             <h3 className="mt-2 text-lg font-semibold text-[#00707F]">{service.subtitle}</h3>

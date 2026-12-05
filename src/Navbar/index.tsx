@@ -1,6 +1,7 @@
 import {useState} from "react";
 import {Link, NavLink} from "react-router-dom";
 import {ChevronDown, Mail, Menu, Phone, X} from "lucide-react";
+import SocialIcon from "../components/socialicon.tsx";
 
 type SubItem = { label: string; to: string };
 type NavItem = { label: string; to: string; children?: SubItem[] };
@@ -72,9 +73,18 @@ export default function Navbar() {
                             <Phone size={14} aria-hidden/> {PHONE}
                         </a>
                         <div className="hidden items-center gap-4 lg:flex">
-                            <a href="https://www.linkedin.com/company/dextsourcing/" className={topLink}>LinkedIn</a>
-                            <a href="https://www.facebook.com/share/Dextsourcing" className={topLink}>Facebook</a>
-                            <a href="https://www.instagram.com/dextsourcing" className={topLink}>Instagram</a>
+                            <a href="https://www.linkedin.com/company/dextsourcing/"
+                               className={`${topLink} inline-flex items-center gap-2`}>
+                                <SocialIcon name="linkedin" size={14}/> LinkedIn
+                            </a>
+                            <a href="https://www.facebook.com/share/Dextsourcing"
+                               className={`${topLink} inline-flex items-center gap-2`}>
+                                <SocialIcon name="facebook" size={14}/> Facebook
+                            </a>
+                            <a href="https://www.instagram.com/dextsourcing"
+                               className={`${topLink} inline-flex items-center gap-2`}>
+                                <SocialIcon name="instagram" size={14}/> Instagram
+                            </a>
                         </div>
                     </div>
                 </div>

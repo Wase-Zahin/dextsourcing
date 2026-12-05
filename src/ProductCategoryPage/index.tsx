@@ -1,9 +1,12 @@
 import {useCallback, useEffect, useMemo, useState} from "react";
+import {createPortal} from "react-dom";
 import {Link, useParams} from "react-router-dom";
 import {ArrowLeft, ChevronLeft, ChevronRight, X} from "lucide-react";
 import PageHeader from "../components/pageheader.tsx";
 import {Reveal} from "../components/reveal.tsx";
 import {getProduct} from "../components/site.ts";
+import ProductImage from "../components/productimage.tsx";
+import {px} from "../Img/images.tsx";
 
 import {knit_tshirt} from "../assets/img/knit-tshirt";
 import {knit_polo} from "../assets/img/knit-polo";
@@ -114,6 +117,32 @@ function getGroups(slug?: string): Group[] {
     return [...own, ...sets];
 }
 
+/** Full-size photo that only appears once completely loaded (no half-drawn image). */
+function LightboxImage({src, alt}: { src: string; alt: string }) {
+    const [loaded, setLoaded] = useState(false);
+    return (
+        <>
+            {!loaded && (
+                <div
+                    className="absolute h-10 w-10 animate-spin rounded-full border-4 border-white/20 border-t-white"
+                    aria-hidden
+                />
+            )}
+            <img
+                src={src}
+                alt={alt}
+                decoding="async"
+                onLoad={() => setLoaded(true)}
+                onError={() => setLoaded(true)}
+                onClick={(e) => e.stopPropagation()}
+                className={`max-h-[85vh] max-w-[calc(100vw-7rem)] bg-slate-100 object-contain p-4 transition-opacity duration-300 sm:p-6 ${
+                    loaded ? "opacity-100" : "opacity-0"
+                }`}
+            />
+        </>
+    );
+}
+
 const ALL = "all";
 const ALL_SETS = "sets";
 
@@ -152,6 +181,15 @@ export default function ProductPage() {
         () => setLightbox((i) => (i === null ? i : (i + 1) % images.length)),
         [images.length],
     );
+
+    // Warm up the neighbouring photos so the arrows switch without a wait.
+    useEffect(() => {
+        if (lightbox === null || images.length < 2) return;
+        for (const d of [1, -1]) {
+            const img = new Image();
+            img.src = images[(lightbox + d + images.length) % images.length].src;
+        }
+    }, [lightbox, images]);
 
     useEffect(() => {
         if (lightbox === null) return;
@@ -192,7 +230,7 @@ export default function ProductPage() {
         <>
             <PageHeader
                 title={product.title}
-                photo={product.photo}
+                photo={px(product.photo)}
                 subtitle={product.tagline}
                 crumbs={[{label: "Products", to: "/products"}, {label: product.title}]}
             />
@@ -261,15 +299,12 @@ export default function ProductPage() {
                                         <button
                                             type="button"
                                             onClick={() => setLightbox(i)}
-                                            className="group relative block aspect-[3/4] w-full overflow-hidden bg-slate-100 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                                            className="group relative block aspect-[3/4] w-full overflow-hidden shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
                                             aria-label={`View ${img.label} photo ${i + 1}`}
                                         >
-                                            <img
+                                            <ProductImage
                                                 src={img.src}
                                                 alt={`${product.title} - ${img.label} ${i + 1}`}
-                                                loading="lazy"
-                                                decoding="async"
-                                                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none"
                                             />
                                         </button>
                                     </Reveal>
@@ -289,7 +324,10 @@ export default function ProductPage() {
                 </div>
             </section>
 
-            {lightbox !== null && images[lightbox] && (
+            {/* Rendered into <body>: the page wrapper's entrance animation uses a
+                transform, which would otherwise pin this "fixed" overlay to the page
+                instead of the screen (the photo ended up off-screen when scrolled). */}
+            {lightbox !== null && images[lightbox] && createPortal(
                 <div
                     className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4"
                     role="dialog"
@@ -315,11 +353,10 @@ export default function ProductPage() {
                     >
                         <ChevronLeft size={26}/>
                     </button>
-                    <img
+                    <LightboxImage
+                        key={images[lightbox].src}
                         src={images[lightbox].src}
                         alt={`${product.title} - ${images[lightbox].label}`}
-                        className="max-h-[88vh] max-w-full object-contain"
-                        onClick={(e) => e.stopPropagation()}
                     />
                     <button
                         type="button"
@@ -335,7 +372,8 @@ export default function ProductPage() {
                     <p className="absolute bottom-4 text-sm text-white/70">
                         {lightbox + 1} / {images.length}
                     </p>
-                </div>
+                </div>,
+                document.body,
             )}
         </>
     );

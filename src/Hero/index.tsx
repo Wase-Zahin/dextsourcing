@@ -76,7 +76,7 @@ export default function Hero() {
         >
             {slides.map((slide, i) => (
                 <div
-                    key={slide.title}
+                    key={i}
                     aria-hidden={i !== index}
                     className={`absolute inset-0 transition-opacity duration-1000 motion-reduce:transition-none ${
                         i === index
@@ -141,9 +141,9 @@ export default function Hero() {
 
             {/* Slide indicators */}
             <div className="absolute inset-x-0 bottom-7 z-10 flex justify-center gap-2">
-                {slides.map((slide, i) => (
+                {slides.map((_, i) => (
                     <button
-                        key={slide.title}
+                        key={i}
                         type="button"
                         onClick={() => setIndex(i)}
                         aria-label={`Go to slide ${i + 1}`}

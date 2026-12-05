@@ -1,88 +1,90 @@
 import {Link} from "react-router-dom";
-import {bg} from "../Img/images.tsx";
+import {photoBg, servicePhotos} from "../assets/img/services";
 
 import {Swiper, SwiperSlide} from "swiper/react";
 import {Autoplay} from "swiper/modules";
 
 import "swiper/css";
 
-const services = [
+const services: { slug: string; to?: string; title: string; photo: string; text: string }[] = [
     {
         slug: "fabric-sourcing",
         title: "Fabric Sourcing",
-        photo: 36296433,
+        photo: servicePhotos["fabric-sourcing"],
         text: "Tested fabrics from trusted mills, matched to your quality and price targets.",
     },
     {
         slug: "r-d",
         title: "Research & Development",
-        photo: 17710255,
+        photo: servicePhotos["r-d"],
         text: "We study trends and fabrics so your product is ready before the season starts.",
     },
     {
         slug: "sample-development",
         title: "Sample Development",
-        photo: 4622203,
+        photo: servicePhotos["sample-development"],
         text: "We always give extra priority to samples that match your tech pack the first time.",
     },
     {
         slug: "merchandising",
         title: "Merchandising",
-        photo: 27893058,
+        photo: servicePhotos["merchandising"],
         text: "Our main concern is your order, followed from costing to shipment by one merchandiser.",
     },
     {
         slug: "production",
         title: "Production",
-        photo: 31031120,
+        photo: servicePhotos["production"],
         text: "Orders placed with compliant factories and tracked closely every day.",
     },
     {
         slug: "qa-and-qc",
         title: "QA and QC",
-        photo: 31251573,
+        photo: servicePhotos["qa-and-qc"],
         text: "A team of experienced inspectors checks inline and final quality to your AQL.",
     },
     {
         slug: "delivery-and-shipment",
         title: "Delivery and Shipment",
-        photo: 3057960,
+        photo: servicePhotos["delivery-and-shipment"],
         text: "Proper packing and on-time goods delivery to your forwarder or port.",
     },
     {
         slug: "knitting",
         title: "Knitting",
-        photo: 31251581,
+        photo: servicePhotos["knitting"],
         text: "Knitting factories equipped for jersey, rib, fleece and sweater panels.",
     },
     {
         slug: "embroidery",
         title: "Embroidery",
-        photo: 29107942,
+        photo: servicePhotos["embroidery"],
         text: "Logos and artwork stitched with consistent quality across every piece.",
     },
     {
         slug: "dying",
+        to: "dying-washing", // both share one detail page
         title: "Garment Dyeing",
-        photo: 37270879,
+        photo: servicePhotos["dying"],
         text: "Dyeing finishes tested for color fastness and feel.",
     },
     {
         slug: "washing",
+        to: "dying-washing", // both share one detail page
         title: "Garment Washing",
-        photo: 37270879,
+        photo: servicePhotos["washing"],
         text: "Washing finishes tested for color fastness and feel.",
     },
     {
         slug: "printing",
         title: "Printing",
-        photo: 17609847,
+        photo: servicePhotos["printing"],
         text: "Screen, digital and pigment printing matched to your approved artwork.",
     },
     {
         slug: "trimming-accessories",
         title: "Trimming & Accessories",
-        photo: 35285958,
+        photo: servicePhotos["trimming-accessories"],
         text: "Labels, buttons, zippers and packaging sourced together with the garment.",
     },
 ];
@@ -136,7 +138,7 @@ export default function Services() {
                                 <li className="group h-full list-none overflow-hidden bg-white shadow-sm transition-shadow duration-300 hover:shadow-xl">
 
                                     <Link
-                                        to={`/services/${s.slug}`}
+                                        to={`/services/${s.to ?? s.slug}`}
                                         className="block h-full"
                                     >
                                         {/* Image */}
@@ -144,7 +146,7 @@ export default function Services() {
                                             <div
                                                 className="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
                                                 style={{
-                                                    backgroundImage: bg(s.photo, 800),
+                                                    backgroundImage: photoBg(s.photo),
                                                 }}
                                                 role="img"
                                                 aria-label={s.title}

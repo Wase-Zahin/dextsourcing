@@ -1,5 +1,6 @@
 import {Link} from "react-router-dom";
 import {Mail, MapPin, Phone} from "lucide-react";
+import SocialIcon from "../components/socialicon.tsx";
 
 const EMAIL = "info@dextsourcingbd.com";
 const PHONE = "+880 1355 330355";
@@ -127,15 +128,18 @@ export default function Footer() {
                             </li>
                         </ul>
 
-                        <div className="mt-7 flex gap-5">
-                            <a href="https://www.linkedin.com/company/dextsourcing/" className={link}>
-                                LinkedIn
+                        <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3">
+                            <a href="https://www.linkedin.com/company/dextsourcing/"
+                               className={`${link} inline-flex items-center gap-2`}>
+                                <SocialIcon name="linkedin"/> LinkedIn
                             </a>
-                            <a href="https://www.facebook.com/share/Dextsourcing" className={link}>
-                                Facebook
+                            <a href="https://www.facebook.com/share/Dextsourcing"
+                               className={`${link} inline-flex items-center gap-2`}>
+                                <SocialIcon name="facebook"/> Facebook
                             </a>
-                            <a href="https://www.instagram.com/dextsourcing" className={link}>
-                                Instagram
+                            <a href="https://www.instagram.com/dextsourcing"
+                               className={`${link} inline-flex items-center gap-2`}>
+                                <SocialIcon name="instagram"/> Instagram
                             </a>
                         </div>
                     </div>

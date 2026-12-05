@@ -11,6 +11,7 @@ const groups: ImageGroups = {
     "Zip-up": [
         "Knit - Hoodie.png",
         "Knit-Hoodie.png",
+        "14.jpeg",
         "Knit-Hoodie-Baby.png",
     ],
     "Pullover": [

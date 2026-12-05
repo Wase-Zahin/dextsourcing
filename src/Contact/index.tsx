@@ -3,6 +3,7 @@ import {CheckCircle2, Clock, Mail, MapPin, Phone, Send} from "lucide-react";
 import PageHeader from "../components/pageheader.tsx";
 import {Reveal} from "../components/reveal.tsx";
 import {SITE} from "../components/site.ts";
+import contactPhoto from "../assets/img/pexels-photo-31251577.avif";
 
 type Fields = { name: string; email: string; phone: string; company: string; subject: string; message: string };
 type Errors = Partial<Record<keyof Fields, string>>;
@@ -81,7 +82,7 @@ export default function Contact() {
         <>
             <PageHeader
                 title="Contact Us"
-                photo={31251577}
+                photo={contactPhoto}
                 subtitle="Send us a tech pack, a sketch or just a question. A real person from our team will reply."
                 crumbs={[{label: "Contact us"}]}
             />

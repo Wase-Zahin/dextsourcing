@@ -33,13 +33,13 @@ const groups: ImageGroups = {
     "Baby set": [
         "Kint-Baby.png",
     ],
+    "Baby dress": [
+        "12.jpeg",
+    ],
     "Ladies": [
         "Kint-Ladies Long.png",
         "Kint-Ladies Longs,.png",
         "Kint-Ladies Longs.png",
-    ],
-    "Under garments": [
-        "Knit - Under Garments.png",
     ],
 };
 

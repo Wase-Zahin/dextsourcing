@@ -5,6 +5,7 @@ import PageHeader from "../components/pageheader.tsx";
 import CertMarquee from "../components/certmarquee.tsx";
 import {Reveal} from "../components/reveal.tsx";
 import {faqs} from "../components/site.ts";
+import {px} from "../Img/images.tsx";
 
 export default function Faq() {
     const [open, setOpen] = useState<number | null>(0);
@@ -21,7 +22,7 @@ export default function Faq() {
         <>
             <PageHeader
                 title="Frequently Asked Questions"
-                photo={31251573}
+                photo={px(31251573)}
                 subtitle="Order quantities, samples, lead times, payment and shipping, answered in one place."
                 crumbs={[{label: "FAQ"}]}
             />

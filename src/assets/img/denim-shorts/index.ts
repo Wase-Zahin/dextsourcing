@@ -28,6 +28,13 @@ const groups: ImageGroups = {
         "Denim (20).png",
         "Denim (21).png",
         "Denim (22).png",
+        "Denim - Ladies Shorts.png",
+        "Denim-Black wash ladies.png",
+        "Denim-Ledies Shorts.png",
+    ],
+    "Ladies - skirts": [
+        "Denim-Light wash-Ladies.png",
+        "Denim-Lt. wash. Ladies.png",
     ],
 };
 

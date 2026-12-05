@@ -2,7 +2,7 @@ import {Link} from "react-router-dom";
 import {ArrowRight, Clock} from "lucide-react";
 import PageHeader from "../components/pageheader.tsx";
 import {Reveal} from "../components/reveal.tsx";
-import {bg} from "../Img/images.tsx";
+import {bg, px} from "../Img/images.tsx";
 import {products} from "../components/site.ts";
 
 export default function ProductsPage() {
@@ -10,7 +10,7 @@ export default function ProductsPage() {
         <>
             <PageHeader
                 title="Our Products"
-                photo={28735221}
+                photo={px(28735221)}
                 subtitle="Woven, knit, sweater and homewear, made in separate specialized factories."
                 crumbs={[{label: "Products"}]}
             />
